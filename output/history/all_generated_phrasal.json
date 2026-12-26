@@ -1978,7 +1978,10 @@
     "bump off",
     "delay departure",
     "step through",
-    "keep receipts"
+    "keep receipts",
+    "owe money",
+    "offer to",
+    "heat off"
   ],
-  "last_updated": "2026-12-26T18:42:52.432571"
+  "last_updated": "2026-12-26T21:26:00.297060"
 }
